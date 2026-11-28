@@ -1,4 +1,4 @@
-# vistalink-com
+# VistaLink
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,133 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vistalink-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vistalink.com/
+VistaLink provides AI-native infrastructure for hotel search, rates, and booking. Their platform aggregates data from over 800,000 hotels, offering APIs that enable developers to search hotel inventory, retrieve pricing, and complete bookings. Targeted at AI travel platforms, OTAs, and other hospitality services, VistaLink aims to simplify integration of hotel data and streamline revenue generation for partners. The service includes comprehensive documentation, sandbox testing, and support for enterprise customers.
+
+**Areas:** Hotel · AI · Travel · Booking · API · Company
+
+## VistaLink on APIs.io
+
+Everything profiled for VistaLink is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vistalink-com/](https://apis.io/providers/vistalink-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [VistaLink Account API](https://apis.io/apis/vistalink-com/vistalink-com-account-api/) — The Account API from VistaLink — 5 operation(s) for account.
+- [VistaLink Guests API](https://apis.io/apis/vistalink-com/vistalink-com-guests-api/) — The Guests API from VistaLink — 2 operation(s) for guests.
+- [VistaLink Hotels API](https://apis.io/apis/vistalink-com/vistalink-com-hotels-api/) — The Hotels API from VistaLink — 3 operation(s) for hotels.
+- [VistaLink Sessions API](https://apis.io/apis/vistalink-com/vistalink-com-sessions-api/) — The Sessions API from VistaLink — 1 operation(s) for sessions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VistaLink Agentic Access](https://apis.io/agentic-access/vistalink-com/vistalink-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ChatRequest](https://apis.io/schemas/vistalink-com/vistalink-com-chat-request/)
+- [ChatResponse](https://apis.io/schemas/vistalink-com/vistalink-com-chat-response/)
+- [CreateKeyRequest](https://apis.io/schemas/vistalink-com/vistalink-com-create-key-request/)
+- [HotelDetail](https://apis.io/schemas/vistalink-com/vistalink-com-hotel-detail/)
+- [SearchRequest](https://apis.io/schemas/vistalink-com/vistalink-com-search-request/)
+- [SearchResponse](https://apis.io/schemas/vistalink-com/vistalink-com-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vistalink Com Context](https://apis.io/jsonld/vistalink-com/vistalink-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VistaLink API Rules](https://apis.io/rules/vistalink-com/vistalink-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VistaLink Authentication](https://apis.io/security/vistalink-com/vistalink-com-authentication/)
+- [VistaLink Domain Security](https://apis.io/security/vistalink-com/vistalink-com-domain-security/)
+- [VistaLink Vulnerability Disclosure](https://apis.io/security/vistalink-com/vistalink-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VistaLink Plans Pricing](https://apis.io/plans/vistalink-com/vistalink-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vistalink.com/)
+- [Documentation](https://vistalink.com/developers/docs)
+- [Getting started](https://vistalink.com/developers/docs/quick-start)
+- [API reference](https://vistalink.com/developers/docs)
+- [Pricing](https://vistalink.com/developers/pricing)
+- [Changelog](https://vistalink.com/developers/docs/changelog)
+- [Terms of service](https://vistalink.com/terms-of-use)
+- [Privacy policy](https://vistalink.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 65.1** — strong · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 60.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 34.2 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 73.2 |
+
+**Agent readiness 38.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vistalink-com/](https://apis.io/providers/vistalink-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VistaLink: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vistalink-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VistaLink provides AI-native infrastructure for hotel search, rates, and booking. Their platform aggregates data from over 800,000 hotels, offering APIs that enable developers to search hotel inventory, retrieve pricing, and complete bookings. Targeted at AI travel platforms, OTAs, and other hospitality services, VistaLink aims to simplify integration of hotel data and streamline revenue generation for partners. The service includes comprehensive documentation, sandbox testing, and support for enterprise customers.
+VistaLink provides an AI-native infrastructure platform enabling developers to search, retrieve rates, and book hotels across a network of 800,000 properties. The service offers a unified API for hotel search, rate retrieval, booking, and related data, supporting semantic queries, image analysis, and review aggregation. It targets AI travel platforms, OTAs, and developers building hospitality solutions, delivering real-time pricing, availability, and booking capabilities with flexible pricing models and enterprise features.
 
-**Areas:** Hotel · AI · Travel · Booking · API · Company
+**Areas:** AI · Hospitality · Travel · HotelSearch · Booking
 
 ## VistaLink on APIs.io
 
@@ -74,10 +74,10 @@ Everything profiled for VistaLink is published on APIs.io rather than in this re
 
 ### APIs (4)
 
-- [VistaLink Account API](https://apis.io/apis/vistalink-com/vistalink-com-account-api/) — The Account API from VistaLink — 5 operation(s) for account.
-- [VistaLink Guests API](https://apis.io/apis/vistalink-com/vistalink-com-guests-api/) — The Guests API from VistaLink — 2 operation(s) for guests.
-- [VistaLink Hotels API](https://apis.io/apis/vistalink-com/vistalink-com-hotels-api/) — The Hotels API from VistaLink — 3 operation(s) for hotels.
-- [VistaLink Sessions API](https://apis.io/apis/vistalink-com/vistalink-com-sessions-api/) — The Sessions API from VistaLink — 1 operation(s) for sessions.
+- [VistaLink Account API](https://apis.io/apis/vistalink-com/vistalink-com-account-api/) — The Account API from VistaLink, for account.
+- [VistaLink Guests API](https://apis.io/apis/vistalink-com/vistalink-com-guests-api/) — The Guests API from VistaLink, for guests.
+- [VistaLink Hotels API](https://apis.io/apis/vistalink-com/vistalink-com-hotels-api/) — The Hotels API from VistaLink, for hotels.
+- [VistaLink Sessions API](https://apis.io/apis/vistalink-com/vistalink-com-sessions-api/) — The Sessions API from VistaLink, for sessions.
 
 ### Published properties
 
@@ -141,18 +141,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 65.1** — strong · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 62.6** — strong · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 60.9 |
+| Discoverability | 83.9 |
+| Contract quality | 68.5 |
 | Contract governance | 79.1 |
-| Operational transparency | 34.2 |
-| Developer ergonomics | 63.6 |
-| Access clarity | 73.2 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 51.5 |
 
-**Agent readiness 38.6** — agent-ready
+**Agent readiness 43.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -163,11 +163,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | documented (partial credit) |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | unknown |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -178,6 +178,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
 
